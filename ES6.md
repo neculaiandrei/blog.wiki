@@ -1,20 +1,67 @@
-ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte multe noi îmbunătățiri față de versiunea anterioară.
+ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte multe noi îmbunătățiri față de versiunea anterioară. Multe din aceste îmbunătățiri au fost scrise în cadrul aplicației. 
 
-În rândurile următoare, voi enumera câteva din îmbunătățirile aduse:
-- clase
-- module
+În rândurile următoare, voi enumera doar câteva din îmbunătățirile aduse:
+- Clase.
+  
+  Deși mecanismul de creare obiecte în Javascript este bazat pe prototipuri, ES6 introduce o sintaxa mai ușoara de a crea obiecte și a moșteni obiecte, față de anterioara.
+
+  ```
+  //clasă moștenește clasa React.Component
+  class SearchBar extends React.Component {
+    constructor(props) {
+      super(props);
+
+      this.state = {
+        active: false,
+      };
+
+      // altă logică specifică constructorului
+    }
+
+  //definire metode
+    handleFocus() {
+      this.setState({ active: true });
+    }
+  }
+  ```
+
+- Module
+  
+  Inspirat din sistemele de module deja existente, CommonJS și AMD, ES6 vine cu propriul sistem de module. Evidențiem în rândurile următoare câteva utilizări ale sintaxei de import/export de module.
+
+  ```
+  export const CREATE_POST_SUCCESS = 'CREATE_POST_SUCCESS';
+  export const EDIT_POST_SUCCESS = 'EDIT_POST_SUCCESS';
+  export const DELETE_POST_SUCCESS = 'DELETE_POST_SUCCESS';
+  export const LOAD_POSTS_SUCCESS = 'LOAD_POSTS_SUCCESS';
+
+  import * as type from './actionTypes';
+  
+  console.log(type.CREATE_POST_SUCCESS);
+  ```
+
+  ```
+  class PostRow extends React.Component { }
+  
+  export default PostRow;
+
+  import PostRow from './PostRow';
+  ```
 - spread operator
 - property shortcut
+- template string
 
-Standardul a fost definitivizat în 2015. Din păcate, putine browsere sunt compatibile 100% cu noul standard. Chiar și-așa, în lumea web, trebuie tot timpul gândită compatibilitatea atât cu toate browserele, cât și cu versiuni anterioare.
+Standardul a fost definitivat în 2015. Din păcate, puține browsere sunt compatibile 100% cu noul standard. Chiar și-așa, în lumea web, trebuie tot timpul gândită compatibilitatea atât cu toate browserele, cât și cu versiuni anterioare.
 
 Dedesubt, avem un tabel privind compatibilitatea browserelor cu noile standarde.
 
-Totodată, ne interesează și suportul noului standard in Node.js.
+Totodată, ne interesează și suportul noului standard în Node.
 Din păcate, de asemenea, versiunea folosită (4.x) nu suportă integral noul standard.
+
+[Compatibilitate ES6](https://kangax.github.io/compat-table/es6/)
 
 Datorită faptului că avem cod comun atât pe partea server, cât și client, preferabil codul ar trebui scris similar, atât pentru compatibilitate, cât și pentru consistență.
 
-Principalul impediment în compatibiltate îl constituie faptul că sistemul de module folosit de Node (CommonJS) este diferit față de sistemul de module ES6. Din fericire, nu suntem singurii ce au întâmpinat această problemă. 
+Principalul impediment în compatibilitate (client/server) îl constituie faptul că sistemul de module folosit de Node, CommonJS este diferit față de sistemul de module ES6. Din fericire, nu suntem singurii ce au întâmpinat această problemă. 
 
 Există o soluție iar ea se numește Babel. Despre ea, vom discuta în rândurile următoare.
