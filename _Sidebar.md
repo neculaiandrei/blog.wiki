@@ -15,6 +15,7 @@
   - [Babel](https://github.com/neculaiandrei/blog/wiki/Babel)
   - [Sourcemaps](https://github.com/neculaiandrei/blog/wiki/Sourcemaps)
 - [Node](https://github.com/neculaiandrei/blog/wiki/Node)
+  - [NPM](https://github.com/neculaiandrei/blog/wiki/NPM)
   - [CommonJS](https://github.com/neculaiandrei/blog/wiki/CommonJS)
   - [Express](https://github.com/neculaiandrei/blog/wiki/Express)
 - [Gulp](https://github.com/neculaiandrei/blog/wiki/Gulp)
