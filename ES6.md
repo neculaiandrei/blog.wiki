@@ -1,6 +1,8 @@
 ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte multe noi îmbunătățiri față de versiunea anterioară. Multe din aceste îmbunătățiri au fost scrise în cadrul aplicației. 
 
-În rândurile următoare, voi enumera doar câteva din îmbunătățirile aduse:
+#Feature-uri
+
+În rândurile următoare, vom enumera doar câteva din îmbunătățirile aduse:
 - Clase
   
   Deși mecanismul de creare obiecte în Javascript este bazat pe prototipuri, ES6 introduce o sintaxa mai ușoara de a crea obiecte și a moșteni obiecte, față de anterioara.
