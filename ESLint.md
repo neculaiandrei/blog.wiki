@@ -38,4 +38,18 @@ Configurările pot fi moștenite precum în exemplul următor.
 
 Configurația de la AirBnb este folosită atât pentru cele mai bune practici ES6 cât și pentru Javascript.
 
-[Exemplu din aplicație. Explicare locuri unde nu era practic].
+```
+{
+  "extends": "airbnb",
+  "rules": {
+    "linebreak-style": ["error", "unix"],
+    "no-param-reassign": "off",
+    "no-underscore-dangle": "off",
+    "react/jsx-filename-extension": [1, { "extensions": [".js", ".jsx"] }],
+    "react/jsx-no-target-blank": 0,
+    "react/jsx-boolean-value": 0
+  }
+}
+```
+
+Spre exemplu, în cadrul aplicației, am folosit extensia .js pentru fișiere ce conțineau markup JSX. Astfel se explică regula `react/jsx-filename-extension`.
