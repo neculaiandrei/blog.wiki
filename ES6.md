@@ -66,7 +66,30 @@ ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte m
   ```
 
 - Property shorthand
+
+  Altă simplificare de sintaxă, este `property shorthand`. Diferența folosirii ei, se poate vedea în următorul fragment:
+  
+  ```
+  //ES5
+  function createMonster(name, power) {
+    return { type: 'Monster', name: name, power: power };
+  }
+  ```
+  
+  ```
+  //ES6
+  function createMonster(name, power) {
+    return { type: 'Monster', name, power };
+  }
+  ```
+ 
 - Template string
+  
+  O modalitate mai ușoară de concatenare a string-urilor cu diverse variabile.
+
+  ```
+  const path = `${config.root}/dist/public`;
+  ```
 
 Standardul a fost definitivat în 2015. Din păcate, puține browsere sunt compatibile 100% cu noul standard. Chiar și-așa, în lumea web, trebuie tot timpul gândită compatibilitatea atât cu toate browserele, cât și cu versiuni anterioare.
 
