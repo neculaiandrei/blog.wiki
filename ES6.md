@@ -30,26 +30,43 @@ ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte m
   Inspirat din sistemele de module deja existente, CommonJS și AMD, ES6 vine cu propriul sistem de module. Evidențiem în rândurile următoare câteva utilizări ale sintaxei de import/export de module.
 
   ```
+  //actionTypes.js
   export const CREATE_POST_SUCCESS = 'CREATE_POST_SUCCESS';
   export const EDIT_POST_SUCCESS = 'EDIT_POST_SUCCESS';
   export const DELETE_POST_SUCCESS = 'DELETE_POST_SUCCESS';
   export const LOAD_POSTS_SUCCESS = 'LOAD_POSTS_SUCCESS';
 
+  //înafara actionTypes.js
   import * as type from './actionTypes';
   
   console.log(type.CREATE_POST_SUCCESS);
   ```
 
   ```
+  //PostRow.js
   class PostRow extends React.Component { }
   
   export default PostRow;
 
+  //înafara PostRow.js
   import PostRow from './PostRow';
   ```
-- spread operator
-- property shortcut
-- template string
+
+- Destructuring assignment
+
+  O sintaxă ce permite extragerea datelor din vectori sau obiecte.
+
+  ```
+  //react-router
+  export IndexRedirect from './IndexRedirect'
+  export Route from './Route'
+
+  //înafara react-router
+  import { Route, IndexRedirect } from 'react-router';
+  ```
+
+- Property shorthand
+- Template string
 
 Standardul a fost definitivat în 2015. Din păcate, puține browsere sunt compatibile 100% cu noul standard. Chiar și-așa, în lumea web, trebuie tot timpul gândită compatibilitatea atât cu toate browserele, cât și cu versiuni anterioare.
 
