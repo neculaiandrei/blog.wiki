@@ -1,0 +1,1 @@
+NPM (Node Package Manager) permite instalarea de noi librarii Node. Acestea pot fi salvate ca dependinte in package.json. Salvând in package.json, aceste dependințe pot fi reinstalate folosind npm install. Astfel, nu trebuie să ne facem grijă de ele. 
