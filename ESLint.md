@@ -32,6 +32,7 @@ Configurările pot fi moștenite precum în exemplul următor.
     "quotes": ["error", "double"],
   }
 }
+```
 
 În cadrul aplicației, a fost folosită configurarea oferită de cei de la AirBnb, cu mici variații. În diverse locuri ale aplicației, configurarea nu era practică și am putut încălca regulile.
 
