@@ -3,7 +3,12 @@ Dată fiind natura flexibilă a limbajului Javascript, linterele sunt folosite a
 Astfel linterele joacă un rol important în scrierea aplicației.
 Exista mai multe lintere: ESLint, JSHint, JSLint.
 
-ESLint este cel mai popular linter pentru Javascript. Popularitatea lui constă în flexibilitatea configurării sale. ESLint permite configurarea mai multor reguli în două maniere:
+ESLint este cel mai popular linter pentru Javascript. Popularitatea lui constă în flexibilitatea configurării sale. Configurarea linterului este bazată pe diverse reguli. Fiecare regulă poate avea 3 valori:
+- `"off"` sau `0` - ignoră regula.
+- `"warn"` sau `1` - tratează regula ca pe un avertisment.
+- `"error"` sau `2` -  tratează regula ca pe o eroare.
+
+ESLint permite configurarea mai multor reguli în două maniere:
 - fișier JSON, folosit pentru definirea regulilor de sintaxa pentru întreg folderul. Poate fi găsită sub forma unui fișier .eslintrc.* sau sub forma unui câmp `eslintConfig` din `package.json`.
 - comentarii Javascript, folosite pentru dezactivarea/activarea linter-ului pentru anumite fișiere sau linii de cod specifice.
 
@@ -16,11 +21,19 @@ console.log('bar');
 /* eslint-enable no-alert, no-console */
 ```
 
-Configurările pot fi moștenite.
+Configurările pot fi moștenite precum în exemplul următor.
 
-[Exemplu configurare activare/dezactivare]
+```
+{
+  "extends": "eslint:recommended",
+  "rules": {
+    "indent": ["error", 4],
+    "linebreak-style": ["error", "unix"],
+    "quotes": ["error", "double"],
+  }
+}
 
-În cadrul aplicației, a fost folosit configurarea oferită de cei de la AirBnb, cu mici variații. În diverse locuri ale aplicației, configurarea nu era practică și am putut încălca regulile.
+În cadrul aplicației, a fost folosită configurarea oferită de cei de la AirBnb, cu mici variații. În diverse locuri ale aplicației, configurarea nu era practică și am putut încălca regulile.
 
 Configurația de la AirBnb este folosită atât pentru cele mai bune practici ES6 cât și pentru Javascript.
 
