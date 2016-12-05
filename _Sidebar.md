@@ -1,10 +1,10 @@
-**Introducere**
+**[Introducere](https://github.com/neculaiandrei/blog/wiki)**
 
-**Scurt istoric**
+**[Scurt istoric](https://github.com/neculaiandrei/blog/wiki/Scurt-istoric)**
 
 **Suport teoretic**
-- HTTP
-- Modelul MVC
+- [HTTP](https://github.com/neculaiandrei/blog/wiki/HTTP)
+- [Modelul MVC](https://github.com/neculaiandrei/blog/wiki/Modelul-MVC)
 - Single Page Application
 - JSON
 - Document Database
@@ -12,7 +12,7 @@
 **Software și Tehnologii folosite**
 - Javascript
   - ES2016
-  - Babel
+  - [Babel](https://github.com/neculaiandrei/blog/wiki/Babel)
   - Sourcemaps
 - Node
   - CommonJS
@@ -22,7 +22,7 @@
 - React
   - React-Router
   - Redux
-- Fetch
+- Fetch API
 - MongoDB
   - Robomongo
 - Visual Studio Code
