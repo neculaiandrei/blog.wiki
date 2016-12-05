@@ -1,1 +1,1 @@
-To do
+CommonJS este un sistem de module folosit pentru aplicațiile Node. Sintaxa de import/export este definită dedesubt.
