@@ -11,7 +11,7 @@
 
 **Software și Tehnologii folosite**
 - [Javascript](https://github.com/neculaiandrei/blog/wiki/Javascript)
-  - [ES2016](https://github.com/neculaiandrei/blog/wiki/ES2016)
+  - [ES6](https://github.com/neculaiandrei/blog/wiki/ES6)
   - [Babel](https://github.com/neculaiandrei/blog/wiki/Babel)
   - [Sourcemaps](https://github.com/neculaiandrei/blog/wiki/Sourcemaps)
 - [Node](https://github.com/neculaiandrei/blog/wiki/Node)
