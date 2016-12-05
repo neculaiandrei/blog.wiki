@@ -6,7 +6,7 @@ ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte m
   Deși mecanismul de creare obiecte în Javascript este bazat pe prototipuri, ES6 introduce o sintaxa mai ușoara de a crea obiecte și a moșteni obiecte, față de anterioara.
 
   ```
-  //clasă moștenește clasa React.Component
+  //clasa moștenește clasa React.Component
   class SearchBar extends React.Component {
     constructor(props) {
       super(props);
