@@ -15,7 +15,24 @@ Paginile statice erau simple și relativ ușor de dezvoltat, ieftin de susținut
 
 Unul dintre cele mai populare în acest sens, este PHP-ul.
 PHP-ul, asemenea altor limbaje, a permis folosirea de cod server direct in html.
-[EXEMPLU COD]
+
+```
+<!-- Razor code -->
+<!-- Single statement block -->
+@{ var myMessage = "Hello World"; }
+
+<!-- Inline expression or variable -->
+<p>The value of myMessage is: @myMessage</p> 
+
+<!-- Multi-statement block -->
+@{
+var greeting = "Welcome to our site!";
+var weekDay = DateTime.Now.DayOfWeek;
+var greetingMessage = greeting + " Here in Huston it is: " + weekDay;
+}
+<p>The greeting is: @greetingMessage</p>
+```
+
 Acest convenient, a venit în ajutorul programatorilor. Aceștia puteau cu ușurință să treacă de la paginile statice existente și să le îmbunătățească cu funcționalitate dinamică.
 
 Imediat după apariția PHP-ului, a apărut și JavaServer Pages. Treptat alte limbaje au apărut. Odata cu cresterea aplicațiilor web, a apărut necesitatea unor noi modalități de structurare a acestora. Astfel devine popular, modelul MVC (model-view-controller).
