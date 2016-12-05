@@ -1,1 +1,1 @@
-To do
+Javascript este limbajul folosit pentru scrierea aplicației atât pentru server, cât și pentru client.
