@@ -91,6 +91,8 @@ ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte m
   const path = `${config.root}/dist/public`;
   ```
 
+### Compatibilitate
+
 Standardul a fost definitivat în 2015. Din păcate, puține browsere sunt compatibile 100% cu noul standard. Chiar și-așa, în lumea web, trebuie tot timpul gândită compatibilitatea atât cu toate browserele, cât și cu versiuni anterioare.
 
 Dedesubt, avem un tabel privind compatibilitatea browserelor cu noile standarde.
