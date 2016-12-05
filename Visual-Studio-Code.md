@@ -10,9 +10,9 @@ Totodată, se află la granița între un editor text și un IDE. În poza alăt
 Pentru realizarea aplicației, am folosit exclusiv VSCode.
 
 Câteva feature-uri ce au ajutat la alegerea acestuia au fost:
-- Debugger Node.js integrat.
-- Suport Git integrat.
-- Cli integrat.
+- [Debugger Node.js integrat.](https://code.visualstudio.com/Docs/editor/debugging#_node-debugging)
+- [Suport Git integrat.](https://code.visualstudio.com/Docs/editor/versioncontrol)
+- [Cli integrat.](https://code.visualstudio.com/docs/editor/integrated-terminal)
 
 ```
 {
