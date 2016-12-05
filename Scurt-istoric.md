@@ -4,7 +4,8 @@ Tuturor oamenilor le place să caute informații pe internet. De aceea, mediul w
 Documentele erau identificate si localizate după un URL și primite folosind singura metodă HTTP existentă la aceeas vreme, GET. Răspunsul cel mai adesea era o pagina HTML ce conținea link-uri către alte resurse relevante.
 Era o maniera simplă de a prezenta informația. O bună vreme (anii 90), această manieră a fost suficientă.
 
-[EXEMPLU IMAGINE]
+[theworldsworstwebsiteever.com](http://www.theworldsworstwebsiteever.com/)
+
 Paginile statice erau simple și relativ ușor de dezvoltat, ieftin de susținut. Erau în egală măsură potrivite și pentru site-uri complexe de știri, cât și pentru site-uri mici.
 
 Însă la scurt timp, a apărut nevoia unor site-uri personalizate cu conținut dinamic, iar paginile statice nu puteau suplini această cerere.
