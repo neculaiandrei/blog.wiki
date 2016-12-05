@@ -4,10 +4,19 @@ Astfel linterele joacă un rol important în scrierea aplicației.
 Exista mai multe lintere: ESLint, JSHint, JSLint.
 
 ESLint este cel mai popular linter pentru Javascript. Popularitatea lui constă în flexibilitatea configurării sale. ESLint permite configurarea mai multor reguli în două maniere:
-- fișier JSON.
-- comentarii Javascript. 
+- fișier JSON, folosit pentru definirea regulilor de sintaxa pentru întreg folderul. Poate fi găsită sub forma unui fișier .eslintrc.* sau sub forma unui câmp *eslintConfig* din *package.json*.
+- comentarii Javascript, folosite pentru dezactivarea/activarea linter-ului pentru anumite fișiere sau linii de cod specifice.
 
-Totodată, ESLint permite cu ușurință dezactivarea linter-ului pentru un anumit fișier sau anumite rânduri din cod. Configurările pot fi moștenite.
+```
+/* eslint-disable no-alert, no-console */
+
+alert('foo');
+console.log('bar');
+
+/* eslint-enable no-alert, no-console */
+```
+
+Configurările pot fi moștenite.
 
 [Exemplu configurare activare/dezactivare]
 
