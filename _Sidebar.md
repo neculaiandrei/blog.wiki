@@ -19,15 +19,15 @@
   - [Express](https://github.com/neculaiandrei/blog/wiki/Express)
 - [Gulp](https://github.com/neculaiandrei/blog/wiki/Gulp)
   - [Nodemon](https://github.com/neculaiandrei/blog/wiki/Nodemon)
-- React
-  - React-Router
-  - Redux
-- Fetch API
-- MongoDB
-  - Robomongo
-- Visual Studio Code
-  - Extensii
-  - ESLint
+- [React](https://github.com/neculaiandrei/blog/wiki/React)
+  - [React-Router](https://github.com/neculaiandrei/blog/wiki/React-Router)
+  - [Redux](https://github.com/neculaiandrei/blog/wiki/Redux)
+- [Fetch API](https://github.com/neculaiandrei/blog/wiki/Fetch-API)
+- [MongoDB](https://github.com/neculaiandrei/blog/wiki/MongoDB)
+  - [Robomongo](https://github.com/neculaiandrei/blog/wiki/Robomongo)
+- [Visual Studio Code](https://github.com/neculaiandrei/blog/wiki/Visual-Studio-Code)
+  - [Extensii](https://github.com/neculaiandrei/blog/wiki/Extensii)
+  - [ESLint](https://github.com/neculaiandrei/blog/wiki/ESLint)
 
 **Aplicație**
 
