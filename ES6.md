@@ -93,6 +93,15 @@ ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte m
   const path = `${config.root}/dist/public`;
   ```
 
+- Variabile const/let
+
+  Înainte de ES6, *var* era modalitate de a declara o variabilă. Ea vine cu un comportament ambiguu, o variabila *var* fiind disponibilă 
+pentru tot blocul funcției, deși a fost declarată în cadrul unui bloc condițional sau un *for*.
+  În a rezolva acest comportament ambiguu, ES6 vine cu *let*, un identificator ce este dispnobil doar în blocul definit.
+  Pentru variabile ce nu vor fi reasignate, ES6 aduce identificatorul *const*.
+  
+  În cadrul aplicației a fost folosit exclusiv *const/let* pentru că însăși folosirea *var* era interzisă printr-o regulă de *ESLint*.
+
 ### Compatibilitate
 
 Standardul a fost definitivat în 2015. Din păcate, puține browsere sunt compatibile 100% cu noul standard. Chiar și-așa, în lumea web, trebuie tot timpul gândită compatibilitatea atât cu toate browserele, cât și cu versiuni anterioare.
