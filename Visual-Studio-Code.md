@@ -1,5 +1,5 @@
 Visual Studio Code face parte din gama de produse Microsoft. Deși au nume asemănătoare, Visual Studio Code este un produs diferit față de Visual Studio.
-Din primele deosebiri, se observă atât faptul că este cross-platform, cât și că este considerabil mai mic.
+Din primele deosebiri, se observă atât faptul că este cross-platform, cât și că este considerabil mai mic. Totodată, este *open-source*.
 
 Visual Studio Code, se dorește o alternativă la editoarele web deja existente (Sublime, Atom Brackets).
 
