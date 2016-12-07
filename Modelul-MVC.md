@@ -15,14 +15,14 @@ proiectului într-o manieră MVC (Model-View-Controller).
 
 ![Modelul MVC](https://s23.postimg.org/yg6re0c6z/mvc.gif)
 
-Modelul reprezintă datele şi organizarea acestora. Spre exemplu, într-o aplicaţie, modelul poate reprezenta datele 
+*Modelul* reprezintă datele şi organizarea acestora. Spre exemplu, într-o aplicaţie, modelul poate reprezenta datele 
 stocate într-o bază de date, care apoi pot fi manipulate în codul aplicaţiei, prin intermediul unor clase, 
 ce mapează tabele definite în baza de date. Aceasta este singura responsabilitate a modelului,
 de a prezenta modul de organizare a datelor.
 
-View-ul reprezintă interfaţa ce este prezentată utilizatorului. Interfaţa va folosi modelul pentru a transmite 
+*View*-ul reprezintă interfaţa ce este prezentată utilizatorului. Interfaţa va folosi modelul pentru a transmite 
 datele necesare utilizatorului.
 
-Controller-ul face legătura dintre cele două prezentate anterior. Orice eveniment ce este declanşat de interfaţă, 
+*Controller*-ul face legătura dintre cele două prezentate anterior. Orice eveniment ce este declanşat de interfaţă, 
 prin intermediul utilizatorului va fi preluat de controller.
 Acesta va şti ce măsuri trebuiesc luate şi va actualiza atât interfaţa cât şi modelul.

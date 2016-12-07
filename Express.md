@@ -22,3 +22,13 @@ app.use(express.static(`${config.root}/dist/public`));
 app.set('views', `${config.root}/dist/views`);
 app.set('view engine', 'ejs');
 ```
+
+O parte importantă în cadrul librării *Express* o reprezintă *router*-ul. El se asigură că pentru fiecare 
+*request* se execută un anumit cod. Ca marea majoritate a regulilor din librăriile Javascript, precum *Gulp*,
+regulile permit expresiii *regex*. Este importantă ordinea definirii lor. De aceea, regulile specifice
+sunt puse înainte regulilor generale. Acest lucru este vizibil și în cadrul aplicației precum se poate vedea.
+
+```
+app.use('/api/posts', postsRouter);
+app.use('/', appRouter);
+```
