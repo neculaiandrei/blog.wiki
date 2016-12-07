@@ -17,5 +17,7 @@ gulp.src(['./src/**/*.js'])
   .pipe(gulp.dest('./dist'))
 ```
 
+Totodată, un task asemănător avem și pentru compilarea codului client.
+
 \* Termenul adecvat este *transpile*, altfel spus transformarea codului dintr-un limbaj într-un alt limbaj.
 
