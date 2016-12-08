@@ -26,7 +26,7 @@
 - [x] [Fetch API](https://github.com/neculaiandrei/blog/wiki/Fetch-API)
 - [ ] [MongoDB](https://github.com/neculaiandrei/blog/wiki/MongoDB)
   - [x] [Robomongo](https://github.com/neculaiandrei/blog/wiki/Robomongo)
-- [Markdown](https://github.com/neculaiandrei/blog/wiki/Markdown)
+- [ ] [Markdown](https://github.com/neculaiandrei/blog/wiki/Markdown)
 - [x] [Visual Studio Code](https://github.com/neculaiandrei/blog/wiki/Visual-Studio-Code)
   - [x] [Extensii](https://github.com/neculaiandrei/blog/wiki/Extensii)
   - [x] [ESLint](https://github.com/neculaiandrei/blog/wiki/ESLint)
