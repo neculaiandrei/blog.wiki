@@ -1,4 +1,4 @@
-- [ ] **[Introducere](https://github.com/neculaiandrei/blog/wiki)**
+- [x] **[Introducere](https://github.com/neculaiandrei/blog/wiki)**
 
 - [ ] **[Scurt istoric](https://github.com/neculaiandrei/blog/wiki/Scurt-istoric)**
 
