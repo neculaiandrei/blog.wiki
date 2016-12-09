@@ -1,4 +1,5 @@
-ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte multe noi îmbunătățiri față de versiunea anterioară. Multe din aceste îmbunătățiri au fost scrise în cadrul aplicației. 
+ES2016 este cel mai nou standard pentru limbajul Javascript. El vine cu foarte multe noi îmbunătățiri față de versiunea anterioară. 
+Multe din aceste îmbunătățiri au fost scrise în cadrul aplicației. 
 
 ### Feature-uri
 
